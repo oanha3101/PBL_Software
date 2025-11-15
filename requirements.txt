@@ -1,0 +1,35 @@
+# AI / Vision
+ultralytics==8.3.225
+deepface==0.0.95
+tensorflow==2.13.0
+opencv-python==4.11.0.86
+
+Pillow==11.3.0
+
+# Web
+Flask==3.1.2
+Flask-SocketIO==5.5.1
+Flask-SQLAlchemy==3.1.1
+flask-cors==6.0.1
+python-dotenv==1.0.1
+
+# Async / Network
+gevent==25.9.1
+gevent-websocket==0.10.1
+gunicorn==23.0.0
+PyMySQL==1.1.1 # MỚI: Thư viện kết nối MySQL
+# Utils
+numpy==1.24.3
+pandas==2.3.2
+requests==2.32.5
+matplotlib>=3.3.0
+scipy>=1.4.1
+psutil
+polars
+tqdm>=4.30.0
+keras>=2.2.0
+mtcnn>=0.1.0
+retina-face>=0.0.14
+fire>=0.4.0
+ultralytics-thop>=2.0.18
+pyyaml>=5.3.1

@@ -1,2 +1,6 @@
-# Ignore datasets
-datasets/
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pkl
+.env
